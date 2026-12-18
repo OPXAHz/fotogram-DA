@@ -13,57 +13,9 @@
         </header>
         <main>
             <h1>Your personal photo album</h1>
-            <div class="photo-container">
-                <!--placeholder-->
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                         src="./img/photos/1.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                         src="./img/photos/2.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                         src="./img/photos/3.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/4.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/5.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/6.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/7.png">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/8.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/9.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/10.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/11.jpg">
-                </div>
-                <div class="photo">
-                    <img onclick="openDialog(this.src)" 
-                    src="./img/photos/12.jpg">
-                </div>
+            <div class="photo-container" id="photoContainer">
             </div>
+            <!--dialog-->
             <dialog id="myDialog">
                 <div class="dialog-text">
                     <span id="myDialogText"></span> 
@@ -72,16 +24,17 @@
                     </button>
                 </div>
                     <img id="dialogImage" src="" alt="Foto">
-                    <div class="arrows">
-                        <button id="arrows">
+                    <div class="arrows-wraper">
+                        <button class="arrows" onclick="arrows(-1)">
                             <img src="./img/left.png">
                         </button>
-                        <span>1/12</span>
-                        <button id="arrows">
+                        <span id="imageCount">1/12</span>
+                        <button class="arrows" onclick="arrows(1)">
                             <img src="./img/right.png">
                         </button>
                     </div>
             </dialog>
+            <!--dialog-->
         </main>
         <footer>
             <div class="footer-content">
@@ -91,4 +44,4 @@
         </footer>
         <script src="script.js"></script>
     </body>
-</html>
+</html> 
