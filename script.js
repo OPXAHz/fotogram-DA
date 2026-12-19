@@ -26,7 +26,9 @@ function render() {
     for (let i = 0; i < photos.length; i++) {
         photoContainer.innerHTML += `
         <div class="photo">
-            <img src="${photos[i]}" onclick="openDialog(this.getAttribute('src'))">
+            <img src="${photos[i]}" 
+             onclick="openDialog(this.getAttribute('src'))" 
+                 alt="Photo ${i + 1} in the photo gallery">
         </div>
         `;
     }
@@ -39,6 +41,7 @@ function openDialog(imageSrc) {
     arrowIndex = photos.findIndex(photo => photo === imageSrc);
 
     dialogImage.src = photos[arrowIndex];
+    dialogImage.alt = "Photo " + (arrowIndex + 1) + " in the photo gallery";
     dialogText.textContent = photos[arrowIndex].split("/").pop().split(".")[0];
 
     updateImageCount();
@@ -65,7 +68,7 @@ function arrows(direction) {
     }
 
     dialogImage.src = photos[arrowIndex];
-
+    dialogImage.alt = "Photo " + (arrowIndex + 1) + " in the photo gallery";
     dialogText.textContent = photos[arrowIndex].split("/").pop().split(".")[0];
 
     updateImageCount();

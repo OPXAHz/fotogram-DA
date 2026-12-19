@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,18 +19,18 @@
             <dialog id="myDialog">
                 <div class="dialog-text">
                     <span id="myDialogText"></span> 
-                    <button onclick="closeDialog()">
-                        <img src="./img/close.png">
+                    <button onclick="closeDialog()" aria-label="Close dialog">
+                        <img src="./img/close.png" alt="close">
                     </button>
                 </div>
-                    <img id="dialogImage" src="" alt="Foto">
+                    <img id="dialogImage" src="" alt="">
                     <div class="arrows-wraper">
-                        <button class="arrows" onclick="arrows(-1)">
-                            <img src="./img/left.png">
+                        <button class="arrows" onclick="arrows(-1)" aria-label="Previous image">
+                            <img src="./img/left.png" alt="left">
                         </button>
                         <span id="imageCount">1/12</span>
-                        <button class="arrows" onclick="arrows(1)">
-                            <img src="./img/right.png">
+                        <button class="arrows" onclick="arrows(1)" aria-label="Next image">
+                            <img src="./img/right.png" alt="right">
                         </button>
                     </div>
             </dialog>
