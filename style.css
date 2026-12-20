@@ -30,6 +30,7 @@ header {
 header img {
   width: 215px;
   height: 41px;
+  margin-left: max(0px, calc((100% - 1170px) / 2));
 }
 
 main {
@@ -210,31 +211,24 @@ button img {
   object-fit: contain;
 }
 
-@media screen and (min-width: 2350px) and (max-width: 2575px) {
-  header img {
-    margin-left: 520px;
+@media screen and (min-width: 1124px) and (max-width: 1440px) {
+  header {
+    padding-left: max(20px, calc((100% - 1024px) / 2));
   }
-}
 
-@media screen and (min-width: 2150px) and (max-width: 2350px) {
   header img {
-    margin-left: 420px;
-  }
-}
-
-@media screen and (min-width: 1950px) and (max-width: 2150px) {
-  header img {
-    margin-left: 320px;
-  }
-}
-
-@media screen and (min-width: 1750px) and (max-width: 1950px) {
-  header img {
-    margin-left: 220px;
+    margin-left: 0;
   }
 }
 
 @media screen and (min-width: 768px) and (max-width: 1124px) {
+  header {
+    padding-left: max(20px, calc((100% - 758px) / 2));
+  }
+
+  header img {
+    margin-left: 0;
+  }
   .photo-container {
     max-width: 758px;
   }
