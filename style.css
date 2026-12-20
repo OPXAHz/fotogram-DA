@@ -74,12 +74,11 @@ main h1 {
 
 .photo:hover img {
   animation: zoomEffect 1s ease forwards;
-  
 }
 
 @keyframes zoomEffect {
   0% {
-    transform: scale(1.0);
+    transform: scale(1);
     border: 1px solid white;
   }
 
@@ -148,7 +147,7 @@ dialog {
   align-items: center;
 }
 
-dialog img {
+#dialogImage {
   width: 560px;
   height: 375px;
   object-fit: cover;
@@ -160,7 +159,6 @@ dialog::backdrop {
 
 dialog:not([open]) {
   display: none;
-
 }
 
 .dialog-text {
@@ -191,15 +189,17 @@ button img {
 
 .arrows-wraper {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-between;
   align-items: center;
   width: 261px;
   height: 60px;
   color: white;
-  gap: 56px;
+  gap: 0;
 }
 
 .arrows {
+  width: 64px;
+  height: 64px;
   background-color: transparent;
   border: none;
 }
@@ -207,12 +207,36 @@ button img {
 .arrows img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
-@media screen and (min-width: 768px) and (max-width: 1024px) {
+@media screen and (min-width: 2350px) and (max-width: 2575px) {
+  header img {
+    margin-left: 520px;
+  }
+}
+
+@media screen and (min-width: 2150px) and (max-width: 2350px) {
+  header img {
+    margin-left: 420px;
+  }
+}
+
+@media screen and (min-width: 1950px) and (max-width: 2150px) {
+  header img {
+    margin-left: 320px;
+  }
+}
+
+@media screen and (min-width: 1750px) and (max-width: 1950px) {
+  header img {
+    margin-left: 220px;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1124px) {
   .photo-container {
-    max-width: 570px;
+    max-width: 758px;
   }
 
   main h1 {
@@ -262,7 +286,7 @@ button img {
     gap: 48px;
   }
 
-  dialog img {
+  #dialogImage {
     width: 400px;
     height: 375px;
   }
@@ -333,7 +357,7 @@ button img {
     gap: 48px;
   }
 
-  dialog img {
+  #dialogImage {
     width: 300px;
     height: 375px;
   }
@@ -432,7 +456,7 @@ button img {
     gap: 48px;
   }
 
-  dialog img {
+  #dialogImage {
     width: 300px;
     height: 375px;
   }
@@ -531,13 +555,13 @@ button img {
     gap: 24px;
   }
 
-  dialog img {
-    width: 200px;
+  #dialogImage {
+    width: 300px;
     height: 375px;
   }
 
   .dialog-text {
-    width: 181px;
+    width: 281px;
     height: 69px;
     display: flex;
     flex-direction: column-reverse;
@@ -547,6 +571,7 @@ button img {
     width: 24px;
     height: 24px;
     padding: 4px;
+    margin-top: 12px;
   }
 
   .dialog-text button {

@@ -21,20 +21,25 @@ const photos = [
 
 let arrowIndex = 0;
 
+function init() {
+    render();
+}
+
 //Render images
 function render() {
     for (let i = 0; i < photos.length; i++) {
         photoContainer.innerHTML += `
         <div class="photo">
             <img src="${photos[i]}" 
-             onclick="openDialog(this.getAttribute('src'))" 
+                 tabindex="0" role="button"
+                 aria-label="Open photo ${i + 1}"
+                 onclick="openDialog(this.getAttribute('src'))" 
+                 onkeydown="if(event.key === 'Enter') { event.preventDefault(); this.click(); }"
                  alt="Photo ${i + 1} in the photo gallery">
         </div>
         `;
-    }
+    }       
 }
-
-render();
 
 //Open  
 function openDialog(imageSrc) {
@@ -51,6 +56,11 @@ function openDialog(imageSrc) {
 
 //Close
 function closeDialog() {
+    dialogRef.addEventListener("click", (event)=> {
+        if (event.target === dialogRef) {
+            dialogRef.close();
+        }
+    });
     dialogRef.close();
     dialogImage.src = "";
 }
